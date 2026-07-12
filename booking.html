@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <title>Book Now — Ink & Iron Tattoo</title>
+    <title>Book Now — Ink & Ivy Tattoo</title>
     <link rel="stylesheet" href="style.css">
   </head>
   <body>
     <header>
-      <h1>Ink & Iron Tattoo</h1>
+      <h1>Ink & Ivy Tattoo</h1>
       <nav>
         <a href="index.html">Home</a>
         <a href="artists.html">Artists</a>
@@ -17,12 +17,44 @@
     <main>
       <section>
         <h2>Book an Appointment</h2>
-        <p>Our online booking system is coming soon. Check back shortly!</p>
+
+        <form id="booking-form">
+          <label for="client-name">Your Name</label>
+          <input type="text" id="client-name" required>
+
+          <label for="artist-select">Choose an Artist</label>
+          <select id="artist-select" required>
+            <option value="">-- Select an artist --</option>
+            <option value="Kerrin Ngo">Kerrin Ngo</option>
+            <option value="Sana">Sana</option>
+          </select>
+
+          <label for="size-select">Tattoo Size</label>
+          <select id="size-select" required></select>
+
+          <label for="color-select">Color Style</label>
+          <select id="color-select" required>
+            <option value="">-- Select --</option>
+            <option value="Black & Grey">Black & Grey</option>
+            <option value="Full Color">Full Color</option>
+          </select>
+
+          <label for="appt-date">Preferred Date</label>
+          <input type="date" id="appt-date" required>
+
+          <label for="appt-time">Preferred Time</label>
+          <select id="appt-time" required></select>
+
+          <button type="submit">Request Appointment</button>
+        </form>
+
+        <div id="booking-summary"></div>
       </section>
     </main>
 
     <footer>
-      <p>&copy; 2026 Ink & Iron Tattoo. All rights reserved.</p>
+      <p>&copy; 2026 Ink & Ivy Tattoo. All rights reserved.</p>
     </footer>
+    <script src="script.js"></script>
   </body>
 </html>
