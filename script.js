@@ -40,3 +40,28 @@ function populateDropdown(selectElement, optionsArray) {
 
 populateDropdown(sizeSelect, sizes);
 populateDropdown(timeSelect, times);
+
+const bookingForm = document.getElementById("booking-form");
+const bookingSummary = document.getElementById("booking-summary");
+
+if (bookingForm) {
+  bookingForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    const clientName = document.getElementById("client-name").value;
+    const artist = document.getElementById("artist-select").value;
+    const size = document.getElementById("size-select").value;
+    const color = document.getElementById("color-select").value;
+    const date = document.getElementById("appt-date").value;
+    const time = document.getElementById("appt-time").value;
+
+    bookingSummary.innerHTML =
+      "<h3>Appointment Requested</h3>" +
+      "<p><strong>Name:</strong> " + clientName + "</p>" +
+      "<p><strong>Artist:</strong> " + artist + "</p>" +
+      "<p><strong>Size:</strong> " + size + "</p>" +
+      "<p><strong>Color:</strong> " + color + "</p>" +
+      "<p><strong>Date:</strong> " + date + "</p>" +
+      "<p><strong>Time:</strong> " + time + "</p>";
+  });
+}
