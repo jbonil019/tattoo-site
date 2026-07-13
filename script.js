@@ -62,6 +62,7 @@ if (bookingForm) {
       "<p><strong>Size:</strong> " + size + "</p>" +
       "<p><strong>Color:</strong> " + color + "</p>" +
       "<p><strong>Date:</strong> " + date + "</p>" +
-      "<p><strong>Time:</strong> " + time + "</p>";
+      "<p><strong>Time:</strong> " + time + "</p>" +
+      "<p>A member of the Ink & Ivy team will contact you shortly to confirm your appointment and discuss your tattoo idea in more detail. </p>";
   });
 }
